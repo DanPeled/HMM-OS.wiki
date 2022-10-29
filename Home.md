@@ -1,0 +1,22 @@
+Welcome to the HMM-OS wiki!
+Created by:
+    DanPeled on https://github.com/DanPeled/HMM-OS
+Commands : [1] website / enter a website <website domain> - enters a website of your choice
+    [2] open <app name> - opens a app of your choice
+    [3] help - opens list of commands
+    [4] desk / desktop - opens your desktop
+    [5] generate password - generates a 12 characters password
+    [6] shut down / power off / power - shut downs the computer
+    [7] you can use math equations e.g - 1 + 5 will return 6
+    [8] print <text> - prints a text in ASCII
+    [9] battery - shows your battery percentage
+    [10] revprint <text> - prints a text backwards
+    [11] date - returns the current date
+    [12] time - returns the current time
+    [13] file - opens a file explorer to choose a file to open from
+    [14] BIOS - displays the user information, requires password entry
+    [15] camera ASCII - opens a webpage of camera to ASCII
+    [16] dice - gives a random number between a chosen min and max
+    [17] cald <year> - return a calendar of a chosen year
+    [18] event -create - creates a event, now just a prototype.
+    [19] event -list - returns a list of exitsing events
