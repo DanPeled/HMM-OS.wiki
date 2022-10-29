@@ -1,7 +1,9 @@
 Welcome to the HMM-OS wiki!
 Created by:
+
     DanPeled on https://github.com/DanPeled/HMM-OS
 Commands : 
+
     [1] website / enter a website <website domain> - enters a website of your choice
     [2] open <app name> - opens a app of your choice
     [3] help - opens list of commands
